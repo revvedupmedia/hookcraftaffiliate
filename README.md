@@ -21,6 +21,10 @@ Dalam `index.html`, cari `const CONFIG`:
 - `autopost.preview`: `true` memaparkan slider pratonton langganan Auto-post (belum dalam terma v1).
   `autopost.rate` dan `autopost.fee` ialah **angka contoh sementara**. Tukar `preview` kepada `false` untuk sembunyikan.
 
+## Logo
+Logo dalam header ialah logo sementara (`assets/logo.png`, `assets/favicon.png`). Untuk guna logo sebenar HookCraft,
+ganti dua fail itu dengan nama yang sama. Kalau logo baharu sudah ada nama jenama, buang teks "HookCraft" dalam `.brand`.
+
 ## Kod rujukan
 Buka page dengan `?ref=REF-XXXXX` dan kod itu dibawa ke semua pautan `/buy-lifetime`.
 Bar kecil di hero memaklumkan pengunjung bahawa mereka datang melalui pautan affiliate.
