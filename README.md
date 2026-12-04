@@ -18,6 +18,7 @@ Dalam `index.html`, cari `const CONFIG`:
 
 - `lifetimeCommission`, `creditsRate`, `creditsAvgTopup`: andaian calculator. Kadar dalam bahagian
   Tawaran ditulis dalam HTML, jadi kemas kini dua-dua tempat jika terma berubah.
+- Banner pakej (Pro, Founder, Founder+) ditulis terus dalam HTML bahagian Tawaran. Harga dan credits ikut jadual tier sebenar; kemas kini jika berubah.
 - `autopost.preview`: `true` memaparkan slider pratonton langganan Auto-post (belum dalam terma v1).
   `autopost.rate` dan `autopost.fee` ialah **angka contoh sementara**. Tukar `preview` kepada `false` untuk sembunyikan.
 
