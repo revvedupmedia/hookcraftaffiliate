@@ -5,7 +5,7 @@ Satu landing page untuk Affiliate Program HookCraft. Angle: **mencari affiliate 
 
 ## Goals
 - Terangkan komisen (Lifetime 20%, pakej credits 5%), cara berfungsi, penjejakan (cookie first-click 7 hari, kod jemputan manual), bayaran setiap Jumaat, peraturan ringkas, FAQ.
-- Calculator contoh komisen: slider dan butang +/−. Dua aliran: jemputan Lifetime (sekali) dan top-up credits (berulang setiap bulan).
+- Calculator contoh komisen: slider dan butang +/−. Jumlah besar di atas; satu slider setiap aliran: jemputan Lifetime (sekali), top-up credits (berulang) dan pratonton Auto-post.
 - Hero ungu dan emas yang garang; kad keluar satu demi satu semasa scroll.
 
 ## Non-goals / anti-goals
@@ -24,5 +24,6 @@ Satu landing page untuk Affiliate Program HookCraft. Angle: **mencari affiliate 
 - Calculator dilabel "contoh kadar", dengan ayat wajib "Pendapatan bergantung pada usaha anda. Tiada jumlah dijamin."
 - CTA utama "Sertai Affiliate Program" → `/buy-lifetime` (syarat sertai ialah Lifetime); pautan kedua "Sudah ada Lifetime?" → `/app/affiliate`.
 - `?ref=KOD` pada URL page disahkan (huruf/nombor/sengkang, 3-32 aksara) lalu dibawa ke semua pautan `/buy-lifetime`; bar kecil memaklumkan pengunjung dan mengingatkan taip kod semasa checkout.
-- Seksyen "Untuk affiliate": jana pautan dan caption (dengan penzahiran affiliate, tanpa janji pendapatan). Komisen untuk orang yang beli Lifetime melalui pautan mereka kekal 20%, satu peringkat.
+- Maklum balas pemilik (4 Dis 2026): ini landing page untuk menarik orang sertai, bukan dokumen. Struktur dipendekkan kepada hero, calculator (jumlah besar di atas, satu slider bagi setiap aliran), tawaran, tiga langkah dan CTA. FAQ, jadual bayaran, peraturan panjang dan alat jana pautan dibuang. Copywriting Helper sudah dilancarkan jadi dipaparkan tanpa label "akan datang".
+- Tawaran hanya menggunakan fakta terma sedia ada; tiada bonus atau promosi rekaan.
 - Dibina dalam repo GitHub ini sahaja; tidak menyentuh projek Lovable dan tidak di-deploy.

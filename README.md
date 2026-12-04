@@ -16,14 +16,14 @@ Tiada build dan tiada dependency.
 ## Tetapan yang boleh diubah
 Dalam `index.html`, cari `const CONFIG`:
 
-- `creditsRate` dan `tiers`: kadar komisen untuk calculator. Jadual komisen dalam HTML ditulis
-  secara manual, jadi kemas kini dua-dua tempat jika terma berubah.
-- `autopost.preview`: `true` memaparkan pratonton langganan Auto-post (belum dalam terma v1).
-  `autopost.rate` ialah **angka contoh sementara**. Tukar `preview` kepada `false` untuk sembunyikan.
+- `lifetimeCommission`, `creditsRate`, `creditsAvgTopup`: andaian calculator. Kadar dalam bahagian
+  Tawaran ditulis dalam HTML, jadi kemas kini dua-dua tempat jika terma berubah.
+- `autopost.preview`: `true` memaparkan slider pratonton langganan Auto-post (belum dalam terma v1).
+  `autopost.rate` dan `autopost.fee` ialah **angka contoh sementara**. Tukar `preview` kepada `false` untuk sembunyikan.
 
 ## Kod rujukan
 Buka page dengan `?ref=REF-XXXXX` dan kod itu dibawa ke semua pautan `/buy-lifetime`.
-Seksyen "Untuk affiliate" menjana pautan dan caption yang sedia dikongsi.
+Bar kecil di hero memaklumkan pengunjung bahawa mereka datang melalui pautan affiliate.
 
 ## Sebelum publish
 - Sahkan pautan `/buy-lifetime`, `/app/affiliate` dan `/terms` wujud pada domain sebenar.
