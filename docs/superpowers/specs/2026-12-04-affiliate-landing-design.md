@@ -1,7 +1,7 @@
 # HookCraft Affiliate landing page: design (short)
 
 ## Intent
-Satu landing page untuk Affiliate Program HookCraft. Tujuan: menarik pengguna Lifetime sedia ada supaya sertai dan promosikan. Fokus affiliate sahaja; tiada bahagian pakej harga.
+Satu landing page untuk Affiliate Program HookCraft. Angle: **mencari affiliate baharu** (bukan end user). Affiliate sedia ada kongsi page ini dengan kod `?ref=` mereka untuk mengajak orang sertai. Fokus affiliate sahaja; tiada bahagian pakej harga.
 
 ## Goals
 - Terangkan komisen (Lifetime 20%, pakej credits 5%), cara berfungsi, penjejakan (cookie first-click 7 hari, kod jemputan manual), bayaran setiap Jumaat, peraturan ringkas, FAQ.
@@ -10,7 +10,7 @@ Satu landing page untuk Affiliate Program HookCraft. Tujuan: menarik pengguna Li
 
 ## Non-goals / anti-goals
 - Tiada janji pendapatan, testimoni, angka pengguna, kelangkaan palsu, nama pembekal AI, atau harga pakej.
-- Tiada komisen Auto-post/langganan (terma v1 tiada). Calculator ikut terma, bukan sebaliknya.
+- Auto-post/langganan: BELUM dalam terma v1. Dipaparkan hanya sebagai **pratonton** (ditanda "Pratonton, belum aktif") dengan kadar contoh dalam `CONFIG.autopost`. Tukar `preview` kepada `false` untuk sembunyikan. Pemilik akan muktamadkan kadar dan terma kemudian.
 - Tidak mengubah kadar atau terma; page hanya memaparkan.
 
 ## Approaches
@@ -22,4 +22,7 @@ Satu landing page untuk Affiliate Program HookCraft. Tujuan: menarik pengguna Li
 - Palet ungu malam + emas; fon Big Shoulders Display (tajuk) dan Hanken Grotesk (isi), self-host.
 - Kadar komisen dalam satu objek `CONFIG` di atas skrip, supaya senang dikemas kini.
 - Calculator dilabel "contoh kadar", dengan ayat wajib "Pendapatan bergantung pada usaha anda. Tiada jumlah dijamin."
-- CTA: sudah Lifetime → `/app/affiliate`; belum → `/buy-lifetime`.
+- CTA utama "Sertai Affiliate Program" → `/buy-lifetime` (syarat sertai ialah Lifetime); pautan kedua "Sudah ada Lifetime?" → `/app/affiliate`.
+- `?ref=KOD` pada URL page disahkan (huruf/nombor/sengkang, 3-32 aksara) lalu dibawa ke semua pautan `/buy-lifetime`; bar kecil memaklumkan pengunjung dan mengingatkan taip kod semasa checkout.
+- Seksyen "Untuk affiliate": jana pautan dan caption (dengan penzahiran affiliate, tanpa janji pendapatan). Komisen untuk orang yang beli Lifetime melalui pautan mereka kekal 20%, satu peringkat.
+- Dibina dalam repo GitHub ini sahaja; tidak menyentuh projek Lovable dan tidak di-deploy.
