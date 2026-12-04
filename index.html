@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Affiliate Program HookCraft: kongsi, dapat komisen setiap Jumaat</title>
-<meta name="description" content="20% untuk setiap Lifetime, 5% untuk setiap pakej credits. Komisen dibayar setiap Jumaat. Kira contoh komisen anda.">
+<title>Affiliate Program HookCraft: kongsi, dapat komisen setiap minggu</title>
+<meta name="description" content="20% untuk setiap Lifetime, 5% untuk setiap pakej credits. Komisen dibayar setiap minggu. Kira contoh komisen anda.">
 <meta name="theme-color" content="#12061f">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preload" href="assets/fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -192,6 +192,28 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.15)}
 .facts span{padding:.45rem 1.1rem;background:rgba(245,184,61,.13);color:var(--gold-hi);font-weight:500;font-size:.96rem;clip-path:polygon(9px 0,100% 0,calc(100% - 9px) 100%,0 100%)}
 @media (max-width:960px){.offers{grid-template-columns:1fr}.offers>*,.offers>.rate,.offers>.perk.wide{grid-column:auto}}
 
+
+/* ---------- Kenapa join ---------- */
+.why-stats{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.stat{display:flex;align-items:center;gap:1.4rem;padding:1.8rem 2rem}
+.stat .n{font-family:var(--display);font-weight:900;font-size:clamp(3.8rem,8vw,6.2rem);line-height:.85;white-space:nowrap;background:linear-gradient(100deg,var(--gold-hi),var(--gold) 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat .n.violet{background:linear-gradient(120deg,var(--lilac),var(--violet-hi));-webkit-background-clip:text;background-clip:text}
+.stat p{color:var(--mute);max-width:18ch;line-height:1.35}
+.why-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1.2rem;margin-top:1.2rem}
+.why-grid>*{grid-column:span 2}
+.why-grid>.w3{grid-column:span 3}
+.problem{padding:1.8rem 1.8rem 2rem}
+.problem h3{font-size:clamp(1.7rem,2.6vw,2.2rem);color:var(--gold-hi)}
+.problem p{color:var(--text);margin-top:.7rem;opacity:.86}
+@media (max-width:960px){.why-stats{grid-template-columns:1fr}.why-grid{grid-template-columns:1fr}.why-grid>*,.why-grid>.w3{grid-column:auto}}
+@media (max-width:420px){.stat{flex-direction:column;align-items:flex-start;gap:.6rem}}
+
+/* tajuk kumpulan dalam Tawaran */
+.grp{grid-column:1/-1;margin-top:1.4rem}
+.grp:first-child{margin-top:0}
+.grp h3{font-size:clamp(1.7rem,3vw,2.3rem);color:var(--gold-hi)}
+.grp p{color:var(--mute);margin-top:.2rem}
+
 /* ---------- Cara sertai ---------- */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
 .step{padding:1.8rem 1.8rem 2rem}
@@ -238,6 +260,7 @@ footer a{text-underline-offset:3px}
     <nav aria-label="Menu utama">
       <ul>
         <li><a href="#kira">Kira komisen</a></li>
+        <li><a href="#kenapa">Kenapa join</a></li>
         <li><a href="#tawaran">Tawaran</a></li>
         <li><a href="#cara">Cara sertai</a></li>
       </ul>
@@ -255,7 +278,7 @@ footer a{text-underline-offset:3px}
       <h1 id="h1">
         <span class="line"><span class="t1">Kongsi HookCraft,</span></span>
         <span class="line"><span class="t2">dapat komisen</span></span>
-        <span class="line"><span class="t3">setiap Jumaat.</span></span>
+        <span class="line"><span class="t3">setiap minggu.</span></span>
       </h1>
       <p class="sub"><b>20%</b> untuk setiap Lifetime, <b>5%</b> untuk setiap pakej credits.</p>
       <div class="actions">
@@ -339,6 +362,50 @@ footer a{text-underline-offset:3px}
   </div>
 </section>
 
+<!-- ================= KENAPA JOIN ================= -->
+<section class="sec" id="kenapa" aria-labelledby="h-kenapa" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-kenapa">Kenapa perlu jadi affiliate HookCraft?</h2>
+      <p class="lede">Produk digital yang mudah dijual, dan masalah yang ramai affiliate hadapi sudah ada penyelesaiannya.</p>
+    </div>
+
+    <div class="why-stats">
+      <article class="cut stat reveal">
+        <span class="n">6,000+</span>
+        <p>pengguna sudah daftar, berbayar dan percuma</p>
+      </article>
+      <article class="cut stat reveal">
+        <span class="n violet">20–30</span>
+        <p>pengguna baharu mendaftar setiap hari</p>
+      </article>
+    </div>
+
+    <div class="why-grid">
+      <article class="cut problem w3 reveal">
+        <h3>“Susah nak tulis caption.”</h3>
+        <p>HookCraft V2 jana hook dan caption jualan untuk Threads, Facebook dan TikTok. Nak promosi HookCraft sendiri? Copywriting Helper siapkan caption lengkap dengan pautan dan penzahiran affiliate.</p>
+      </article>
+      <article class="cut problem w3 reveal">
+        <h3>“Gambar produk nampak biasa.”</h3>
+        <p>AffiSnap V2 tukar gambar produk jadi gambar gaya UGC, macam ada orang pegang atau guna produk tu.</p>
+      </article>
+      <article class="cut problem reveal">
+        <h3>“Tak tahu nak buat video.”</h3>
+        <p>PromptGen dan VidGen bantu anda dapatkan prompt dan video produk.</p>
+      </article>
+      <article class="cut problem reveal">
+        <h3>“Kehabisan idea kandungan.”</h3>
+        <p>Content Planner bantu rancang kandungan anda. Ada dalam Pro, Founder dan Founder+.</p>
+      </article>
+      <article class="cut problem reveal">
+        <h3>“Produk susah nak jual.”</h3>
+        <p>Bayar sekali, tiada langganan bulanan. Lifetime dari RM25, jadi mudah untuk orang buat keputusan.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- ================= TAWARAN ================= -->
 <section class="sec" id="tawaran" aria-labelledby="h-tawaran" style="padding-top:0">
   <div class="wrap">
@@ -346,6 +413,7 @@ footer a{text-underline-offset:3px}
       <h2 id="h-tawaran">Tawaran untuk affiliate HookCraft.</h2>
     </div>
     <div class="offers">
+      <div class="grp"><h3>Komisen anda</h3></div>
       <article class="cut rate is-gold reveal">
         <span class="big">20%</span>
         <h3>Setiap Lifetime yang dijemput</h3>
@@ -358,6 +426,7 @@ footer a{text-underline-offset:3px}
       </article>
 
       <!-- Pakej yang dijual. Harga dan credits ikut jadual tier sebenar; kemas kini di sini jika berubah. -->
+      <div class="grp"><h3>Pakej Lifetime yang anda promosikan</h3><p>Lifetime dari RM25, bayar sekali.</p></div>
       <article class="cut pack reveal">
         <h3>Pro</h3>
         <p class="price">RM25 <small>bayar sekali</small></p>
@@ -374,6 +443,7 @@ footer a{text-underline-offset:3px}
         <ul><li>20 credits setiap minggu</li><li>Bonus 100 credits sekali</li></ul>
       </article>
 
+      <div class="grp"><h3>Sokongan untuk anda</h3></div>
       <article class="cut perk wide reveal">
         <h3>Poster dan Copywriting Helper</h3>
         <p>Poster siap guna, dan caption promosi percuma 10 jana sehari dengan pautan serta penzahiran dimasukkan automatik.</p>
@@ -411,7 +481,7 @@ footer a{text-underline-offset:3px}
       </article>
       <article class="cut step reveal">
         <span class="no" aria-hidden="true">3</span>
-        <h3>Dapat komisen setiap Jumaat</h3>
+        <h3>Dapat komisen setiap minggu</h3>
         <p>Jemputan yang membeli muncul dalam dashboard anda.</p>
       </article>
     </div>

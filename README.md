@@ -22,6 +22,10 @@ Dalam `index.html`, cari `const CONFIG`:
 - `autopost.preview`: `true` memaparkan slider pratonton langganan Auto-post (belum dalam terma v1).
   `autopost.rate` dan `autopost.fee` ialah **angka contoh sementara**. Tukar `preview` kepada `false` untuk sembunyikan.
 
+## Angka permintaan
+Bahagian "Kenapa perlu jadi affiliate" memaparkan 6,000+ pengguna dan 20–30 pengguna baharu sehari. Angka ini diberi pemilik (Dis 2026, berbayar dan percuma);
+kemas kini dalam HTML apabila berubah. Jangan ganti dengan angka jualan.
+
 ## Logo
 Logo dalam header ialah logo sementara (`assets/logo.png`, `assets/favicon.png`). Untuk guna logo sebenar HookCraft,
 ganti dua fail itu dengan nama yang sama. Kalau logo baharu sudah ada nama jenama, buang teks "HookCraft" dalam `.brand`.
