@@ -27,3 +27,4 @@ Satu landing page untuk Affiliate Program HookCraft. Angle: **mencari affiliate 
 - Maklum balas pemilik (4 Dis 2026): ini landing page untuk menarik orang sertai, bukan dokumen. Struktur dipendekkan kepada hero, calculator (jumlah besar di atas, satu slider bagi setiap aliran), tawaran, tiga langkah dan CTA. FAQ, jadual bayaran, peraturan panjang dan alat jana pautan dibuang. Copywriting Helper sudah dilancarkan jadi dipaparkan tanpa label "akan datang".
 - Tawaran hanya menggunakan fakta terma sedia ada; tiada bonus atau promosi rekaan.
 - Dibina dalam repo GitHub ini sahaja; tidak menyentuh projek Lovable dan tidak di-deploy.
+- Tujuan page (5 Dis 2026): affiliate sedia ada kongsi page ini (dengan `?ref=KOD`) untuk merekrut affiliate baharu. Bahagian "Sertai sekarang" di hujung page ada ruangan kod jemputan dan tiga pakej dengan butang beli ke `/buy-lifetime?ref=KOD`. CTA di atas skrol ke bahagian ini.

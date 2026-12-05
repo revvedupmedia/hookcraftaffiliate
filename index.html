@@ -233,7 +233,18 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.15)}
 .final{position:relative;overflow:hidden;padding:clamp(4.5rem,9vw,8rem) 0;isolation:isolate}
 .final::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(55% 80% at 85% 50%,rgba(124,58,237,.5),transparent 70%),radial-gradient(40% 60% at 0% 100%,rgba(245,184,61,.18),transparent 70%)}
 .final h2{font-size:clamp(3rem,8vw,6.4rem);max-width:12ch;line-height:.92}
-.final .actions{margin-top:2rem;display:flex;gap:1rem 1.6rem;flex-wrap:wrap;align-items:center}
+.final .lede{max-width:52ch}
+.final .actions{margin-top:1.8rem}
+.refbox{margin-top:2rem;max-width:560px;padding:1.6rem 1.8rem 1.7rem}
+.refbox label{display:block;font-weight:700;margin-bottom:.5rem}
+.refbox input{width:100%;background:rgba(0,0,0,.3);border:1.5px solid var(--line);color:var(--gold-hi);padding:.7rem 1rem;border-radius:0;font-family:var(--display);font-weight:800;font-size:1.9rem;letter-spacing:.06em}
+.refbox input::placeholder{color:rgba(227,211,255,.3)}
+.refbox input:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-color:transparent}
+.note{margin-top:.6rem;color:var(--mute);font-size:.95rem;line-height:1.5}
+.note.bad{color:#ff9db4}
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.4rem}
+.pack .btn{margin-top:1.4rem}
+@media (max-width:860px){.packs{grid-template-columns:1fr}}
 .final .actions a.alt{color:var(--mute);text-underline-offset:4px}
 .rules-line{margin-top:1.8rem;max-width:62ch;color:var(--mute);font-size:.96rem}
 footer{border-top:1px solid var(--line);padding:2rem 0 2.6rem;color:var(--mute);font-size:.92rem}
@@ -270,7 +281,7 @@ footer a{text-underline-offset:3px}
         <li><a href="#cara">Cara sertai</a></li>
       </ul>
     </nav>
-    <a class="btn btn-gold btn-sm" href="/buy-lifetime">Sertai</a>
+    <a class="btn btn-gold btn-sm" href="#beli">Sertai</a>
   </div>
 </header>
 
@@ -286,7 +297,7 @@ footer a{text-underline-offset:3px}
       </h1>
       <p class="sub"><b>20%</b> untuk setiap Lifetime, <b>5%</b> untuk setiap pakej credits.</p>
       <div class="actions">
-        <a class="btn btn-gold" href="/buy-lifetime">Sertai Affiliate Program</a>
+        <a class="btn btn-gold" href="#beli">Sertai Affiliate Program</a>
         <a class="alt" href="/app/affiliate">Sudah ada Lifetime? Buka dashboard</a>
       </div>
       <p class="fine">Syarat sertai: pemilik Lifetime HookCraft, umur 18 tahun ke atas.</p>
@@ -346,7 +357,7 @@ footer a{text-underline-offset:3px}
             <span style="--c:var(--lilac)" id="leg-c" hidden>Auto-post <b id="v-c">RM0</b></span>
           </div>
         </div>
-        <a class="btn btn-gold" href="/buy-lifetime">Sertai Affiliate Program</a>
+        <a class="btn btn-gold" href="#beli">Sertai Affiliate Program</a>
       </div>
 
       <div class="sliders" id="sliders">
@@ -447,24 +458,6 @@ footer a{text-underline-offset:3px}
         <p>Tiada had pembelian ulang. Pembeli top up lagi, anda dapat lagi.</p>
       </article>
 
-      <!-- Pakej yang dijual. Harga dan credits ikut jadual tier sebenar; kemas kini di sini jika berubah. -->
-      <div class="grp"><h3>Pakej Lifetime yang anda promosikan</h3><p>Lifetime dari RM25, bayar sekali.</p></div>
-      <article class="cut pack reveal">
-        <h3>Pro</h3>
-        <p class="price">RM25 <small>bayar sekali</small></p>
-        <ul><li>5 credits setiap minggu</li><li>Bonus 20 credits sekali</li></ul>
-      </article>
-      <article class="cut pack reveal">
-        <h3>Founder</h3>
-        <p class="price">RM35 <small>bayar sekali</small></p>
-        <ul><li>15 credits setiap minggu</li><li>Bonus 80 credits sekali</li></ul>
-      </article>
-      <article class="cut pack reveal">
-        <h3>Founder+</h3>
-        <p class="price">RM49 <small>bayar sekali</small></p>
-        <ul><li>20 credits setiap minggu</li><li>Bonus 100 credits sekali</li></ul>
-      </article>
-
       <div class="grp"><h3>Sokongan untuk anda</h3></div>
       <article class="cut perk wide reveal">
         <h3>Poster dan Copywriting Helper</h3>
@@ -510,14 +503,41 @@ footer a{text-underline-offset:3px}
   </div>
 </section>
 
-<!-- ================= CTA AKHIR ================= -->
-<section class="final" aria-labelledby="h-final">
+<!-- ================= SERTAI / BELI ================= -->
+<section class="final" id="beli" aria-labelledby="h-beli">
   <div class="wrap">
-    <h2 id="h-final" class="gold-text">Mula kongsi hari ini.</h2>
-    <div class="actions">
-      <a class="btn btn-gold" href="/buy-lifetime">Sertai Affiliate Program</a>
-      <a class="alt" href="/app/affiliate">Sudah ada Lifetime? Buka dashboard</a>
+    <h2 id="h-beli" class="gold-text">Sertai sekarang.</h2>
+    <p class="lede">Beli Lifetime melalui halaman ini dan terus sertai Affiliate Program. Lifetime dari RM25, bayar sekali.</p>
+
+    <div class="cut refbox reveal">
+      <label for="ref-code">Kod jemputan</label>
+      <input id="ref-code" type="text" placeholder="REF-XXXXX" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="32" aria-describedby="ref-note">
+      <p class="note" id="ref-note" aria-live="polite"></p>
     </div>
+
+    <!-- Pakej yang dijual. Harga dan credits ikut jadual tier sebenar; kemas kini di sini jika berubah. -->
+    <div class="packs">
+      <article class="cut pack reveal">
+        <h3>Pro</h3>
+        <p class="price">RM25 <small>bayar sekali</small></p>
+        <ul><li>5 credits setiap minggu</li><li>Bonus 20 credits sekali</li></ul>
+        <a class="btn btn-gold btn-sm" href="/buy-lifetime" data-buy>Pilih Pro</a>
+      </article>
+      <article class="cut pack reveal">
+        <h3>Founder</h3>
+        <p class="price">RM35 <small>bayar sekali</small></p>
+        <ul><li>15 credits setiap minggu</li><li>Bonus 80 credits sekali</li></ul>
+        <a class="btn btn-gold btn-sm" href="/buy-lifetime" data-buy>Pilih Founder</a>
+      </article>
+      <article class="cut pack reveal">
+        <h3>Founder+</h3>
+        <p class="price">RM49 <small>bayar sekali</small></p>
+        <ul><li>20 credits setiap minggu</li><li>Bonus 100 credits sekali</li></ul>
+        <a class="btn btn-gold btn-sm" href="/buy-lifetime" data-buy>Pilih Founder+</a>
+      </article>
+    </div>
+
+    <p class="actions"><a class="alt" href="/app/affiliate">Sudah ada Lifetime? Buka dashboard</a></p>
     <p class="rules-line">Nyatakan anda affiliate semasa berkongsi. Iklan berbayar dibenarkan. Jangan janji pendapatan, spam atau bida kata kunci “HookCraft”.</p>
   </div>
 </section>
@@ -544,7 +564,8 @@ const CONFIG = {
   /* PRATONTON: langganan Auto-post BELUM dalam terma v1.
      Kadar dan yuran di bawah hanya angka contoh sementara.
      Tukar preview kepada false untuk menyembunyikan. */
-  autopost: { preview: true, rate: 0.10, fee: 30 }
+  autopost: { preview: true, rate: 0.10, fee: 30 },
+  buyPath: '/buy-lifetime'    /* halaman beli; kod jemputan ditambah sebagai ?ref=KOD */
 };
 
 (() => {
@@ -625,16 +646,31 @@ const CONFIG = {
   }
   update();
 
-  /* ---------- kod rujukan (?ref=) dibawa ke halaman beli ---------- */
+  /* ---------- kod rujukan: dari ?ref= atau ditaip sendiri, dibawa ke halaman beli ---------- */
   const CODE_RE = /^[A-Za-z0-9_-]{3,32}$/;
+  const buyLinks = $$('a[data-buy]');
+  const codeIn = $('#ref-code'), note = $('#ref-note');
+  const applyCode = () => {
+    const v = codeIn.value.trim();
+    const ok = CODE_RE.test(v);
+    buyLinks.forEach(a => { a.href = CONFIG.buyPath + (ok ? '?ref=' + encodeURIComponent(v) : ''); });
+    note.classList.toggle('bad', !!v && !ok);
+    note.textContent = !v
+      ? 'Ada kod jemputan? Taip di sini supaya pengajak anda dikreditkan. Anda juga boleh taip dalam ruangan “Kod jemputan” semasa checkout.'
+      : ok
+        ? `Kod ${v} akan dibawa ke halaman beli. Pengajak anda mungkin dapat komisen jika anda beli Lifetime.`
+        : 'Kod hanya boleh ada huruf, nombor dan sengkang (3 hingga 32 aksara).';
+  };
   const refParam = new URLSearchParams(location.search).get('ref');
   if (refParam && CODE_RE.test(refParam)) {
-    $$('a[href^="/buy-lifetime"]').forEach(a => { a.href = '/buy-lifetime?ref=' + encodeURIComponent(refParam); });
+    codeIn.value = refParam;
     const bar = $('#refbar');
     bar.append('Anda sampai melalui pautan affiliate dengan kod ', Object.assign(document.createElement('b'), { textContent: refParam }),
-      '. Pengajak mungkin dapat komisen jika anda beli Lifetime. Kalau kod tidak muncul di halaman beli, taip ia dalam ruangan “Kod jemputan” semasa checkout.');
+      '. Kod ini sudah dimasukkan di bahagian Sertai di bawah.');
     bar.hidden = false;
   }
+  codeIn.addEventListener('input', applyCode);
+  applyCode();
 
   /* ---------- kad keluar satu demi satu ketika scroll ---------- */
   const items = $$('.reveal');

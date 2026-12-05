@@ -30,9 +30,16 @@ kemas kini dalam HTML apabila berubah. Jangan ganti dengan angka jualan.
 Logo dalam header ialah logo sementara (`assets/logo.png`, `assets/favicon.png`). Untuk guna logo sebenar HookCraft,
 ganti dua fail itu dengan nama yang sama. Kalau logo baharu sudah ada nama jenama, buang teks "HookCraft" dalam `.brand`.
 
-## Kod rujukan
-Buka page dengan `?ref=REF-XXXXX` dan kod itu dibawa ke semua pautan `/buy-lifetime`.
-Bar kecil di hero memaklumkan pengunjung bahawa mereka datang melalui pautan affiliate.
+## Kod rujukan dan bahagian beli
+Page ini dikongsi oleh affiliate untuk mencari affiliate baharu. Pautan yang dikongsi ialah alamat page ini dengan kod affiliate,
+contohnya `https://<domain>/affiliate?ref=REF-XXXXX`.
+
+- Kod daripada `?ref=` dimasukkan automatik dalam ruangan "Kod jemputan" di bahagian "Sertai sekarang" (hujung page).
+  Pengunjung juga boleh menaip kod sendiri. Kod disahkan (huruf, nombor, sengkang, 3 hingga 32 aksara).
+- Semua butang beli (Pilih Pro, Founder, Founder+) menuju ke `/buy-lifetime?ref=KOD` (`CONFIG.buyPath`).
+  Tiada parameter pilihan pakej dihantar kerana saya tak tahu halaman beli menyokongnya; pengunjung memilih pakej di sana.
+- Butang "Sertai Affiliate Program" di atas hanya skrol ke bahagian beli ini supaya kod sentiasa dibawa.
+- Pengajak dimaklumkan kepada pembeli: "Pengajak anda mungkin dapat komisen jika anda beli Lifetime."
 
 ## Sebelum publish
 - Sahkan pautan `/buy-lifetime`, `/app/affiliate` dan `/terms` wujud pada domain sebenar.
