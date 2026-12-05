@@ -36,7 +36,7 @@ contohnya `https://<domain>/affiliate?ref=REF-XXXXX`.
 
 - Kod daripada `?ref=` dimasukkan automatik dalam ruangan "Kod jemputan" di bahagian "Sertai sekarang" (hujung page).
   Pengunjung juga boleh menaip kod sendiri. Kod disahkan (huruf, nombor, sengkang, 3 hingga 32 aksara).
-- Semua butang beli (Pilih Pro, Founder, Founder+) menuju ke `/buy-lifetime?ref=KOD` (`CONFIG.buyPath`).
+- Semua butang beli ("Lihat butiran dan beli" pada Pro, Founder, Founder+; Founder+ berlabel "Paling berbaloi") menuju ke `/buy-lifetime?ref=KOD` (`CONFIG.buyPath`).
   Tiada parameter pilihan pakej dihantar kerana saya tak tahu halaman beli menyokongnya; pengunjung memilih pakej di sana.
 - Butang "Sertai Affiliate Program" di atas hanya skrol ke bahagian beli ini supaya kod sentiasa dibawa.
 - Pengajak dimaklumkan kepada pembeli: "Pengajak anda mungkin dapat komisen jika anda beli Lifetime."
