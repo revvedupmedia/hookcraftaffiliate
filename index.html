@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Affiliate Program HookCraft: kongsi, dapat komisen setiap minggu</title>
+<title>Affiliate Program HookCraft: kongsi, dapat komisen</title>
 <meta name="description" content="20% untuk setiap Lifetime, 5% untuk setiap pakej credits. Komisen dibayar setiap minggu. Kira contoh komisen anda.">
 <meta name="theme-color" content="#12061f">
 <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -88,12 +88,10 @@ nav a:hover{color:var(--gold-hi)}
 .hero h1 .line{display:block;overflow:hidden;padding:.04em .15em .02em 0;margin-right:-.15em}
 .hero h1 .line>span{display:block;transform:translateY(112%) skewY(5deg);transform-origin:left bottom;animation:slam .95s var(--ease) forwards}
 .hero h1 .line:nth-child(1)>span{animation-delay:.1s}
-.hero h1 .line:nth-child(2)>span{animation-delay:.28s}
-.hero h1 .line:nth-child(3)>span{animation-delay:.46s}
+.hero h1 .line:nth-child(2)>span{animation-delay:.3s}
 @keyframes slam{to{transform:none}}
 .t1,.t3{background-size:230% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:slam .95s var(--ease) forwards,shimmer 7s linear 1.6s infinite}
 .t1{background-image:linear-gradient(100deg,var(--gold-hi) 0,var(--gold) 28%,#fff1c7 50%,var(--gold) 72%,var(--gold-hi) 100%)}
-.t2{-webkit-text-stroke:2px var(--gold);color:transparent;paint-order:stroke fill}
 .t3{background-image:linear-gradient(100deg,var(--violet-hi) 0,#8b4dff 22%,var(--gold) 58%,var(--gold-hi) 78%,var(--gold) 100%)}
 @keyframes shimmer{to{background-position:-230% 0}}
 .hero .sub{margin-top:2rem;font-size:clamp(1.15rem,2vw,1.45rem);line-height:1.45;max-width:34ch;opacity:0;animation:fadeup .8s var(--ease) 1s forwards}
@@ -102,23 +100,28 @@ nav a:hover{color:var(--gold-hi)}
 .hero .actions a.alt{color:var(--mute);font-size:.98rem;text-underline-offset:4px}
 .hero .actions a.alt:hover{color:var(--gold-hi)}
 .hero .fine{margin-top:1.4rem;font-size:.9rem;color:var(--mute);opacity:0;animation:fadeup .8s var(--ease) 1.3s forwards}
-@keyframes fadeup{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 .refbar{margin-top:1.2rem;max-width:56ch;padding:.9rem 1.1rem;border-left:3px solid var(--violet-hi);background:rgba(177,132,255,.14);font-size:.95rem;line-height:1.5}
 .refbar b{font-family:var(--display);font-weight:800;font-size:1.25rem;letter-spacing:.05em;color:var(--gold-hi)}
 
-/* mata kail */
-.hook-art{position:relative;justify-self:end;width:min(100%,360px);transform-origin:50% 0;animation:sway 6s ease-in-out 2.4s infinite}
-.hook-art svg{width:100%;height:auto;overflow:visible}
-.hook-path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.5s var(--ease) .2s forwards}
-.hook-line{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.2s var(--ease) 0s forwards}
-.coin{transform-origin:160px 0;animation:drop 1.1s cubic-bezier(.3,1.5,.5,1) 1.1s both}
-@keyframes draw{to{stroke-dashoffset:0}}
-.hook-tip{opacity:0;animation:fadeup .5s ease 1.4s forwards}
-@keyframes drop{from{transform:translateY(-300px);opacity:0}to{transform:none;opacity:1}}
-@keyframes sway{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
+/* syiling dan pautan */
+.hero-art{position:relative;justify-self:end;width:min(100%,380px);animation:floaty 7s ease-in-out 2.6s infinite}
+.hero-art svg{width:100%;height:auto;overflow:visible}
+.pc{animation:drop 1s cubic-bezier(.3,1.4,.5,1) both}
+.pc1{animation-delay:.25s}.pc2{animation-delay:.45s}.pc3{animation-delay:.65s}.pc4{animation-delay:.85s}
+.vcoin{transform-box:fill-box;transform-origin:center;animation:pop .8s cubic-bezier(.3,1.5,.5,1) 1.45s both,bob 5s ease-in-out 2.3s infinite}
+.chip{animation:chipin .7s var(--ease) 1.8s both}
+.spark{transform-box:fill-box;transform-origin:center;animation:pop .6s ease 2s both,twinkle 3.2s ease-in-out 2.6s infinite}
+.spark.s2{animation-delay:2.2s,3s}
+@keyframes drop{from{transform:translateY(-320px);opacity:0}to{transform:none;opacity:1}}
+@keyframes pop{from{transform:scale(0);opacity:0}to{transform:none;opacity:1}}
+@keyframes chipin{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes twinkle{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes fadeup{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @media (max-width:1100px){
   .hero .wrap{grid-template-columns:1fr}
-  .hook-art{position:absolute;right:-30px;top:60px;width:190px;opacity:.32;z-index:-1}
+  .hero-art{position:absolute;right:-24px;top:70px;width:200px;opacity:.3;z-index:-1}
   .hero{align-items:flex-end}
 }
 
@@ -243,7 +246,6 @@ footer a{text-underline-offset:3px}
   *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
   .hero h1 .line>span,.hero .sub,.hero .actions,.hero .fine{opacity:1;transform:none}
   .js .reveal{opacity:1;transform:none}
-  .hook-path,.hook-line{stroke-dashoffset:0}
 }
 </style>
 </head>
@@ -277,8 +279,7 @@ footer a{text-underline-offset:3px}
     <div>
       <h1 id="h1">
         <span class="line"><span class="t1">Kongsi HookCraft,</span></span>
-        <span class="line"><span class="t2">dapat komisen</span></span>
-        <span class="line"><span class="t3">setiap minggu.</span></span>
+        <span class="line"><span class="t3">dapat komisen.</span></span>
       </h1>
       <p class="sub"><b>20%</b> untuk setiap Lifetime, <b>5%</b> untuk setiap pakej credits.</p>
       <div class="actions">
@@ -288,21 +289,39 @@ footer a{text-underline-offset:3px}
       <p class="fine">Syarat sertai: pemilik Lifetime HookCraft, umur 18 tahun ke atas.</p>
       <p class="refbar" id="refbar" hidden></p>
     </div>
-    <div class="hook-art" aria-hidden="true">
-      <svg viewBox="0 0 320 520" fill="none">
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 360 500" fill="none">
         <defs>
-          <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe3a1"/><stop offset=".55" stop-color="#f5b83d"/><stop offset="1" stop-color="#b9771a"/></linearGradient>
-          <radialGradient id="cg" cx=".35" cy=".3" r=".9"><stop stop-color="#fff3cf"/><stop offset=".45" stop-color="#f5b83d"/><stop offset="1" stop-color="#9a5f10"/></radialGradient>
+          <linearGradient id="side" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d98f1e"/><stop offset="1" stop-color="#7a4a0c"/></linearGradient>
+          <radialGradient id="top" cx=".38" cy=".3" r=".9"><stop stop-color="#fff3cf"/><stop offset=".5" stop-color="#f5b83d"/><stop offset="1" stop-color="#d9921f"/></radialGradient>
+          <radialGradient id="vio" cx=".35" cy=".3" r=".9"><stop stop-color="#f1e8ff"/><stop offset=".45" stop-color="#b184ff"/><stop offset="1" stop-color="#5b21b6"/></radialGradient>
+          <g id="coin">
+            <path d="M-110 0v26a110 34 0 0 0 220 0V0z" fill="url(#side)"/>
+            <ellipse rx="110" ry="34" fill="url(#top)"/>
+            <ellipse rx="88" ry="26" stroke="#9a5f10" stroke-width="2.5" opacity=".55"/>
+          </g>
         </defs>
-        <path class="hook-line" pathLength="1" d="M250 -200V30" stroke="#b184ff" stroke-width="3"/>
-        <circle cx="250" cy="48" r="17" stroke="url(#hg)" stroke-width="9"/>
-        <g class="coin">
-          <circle cx="158" cy="372" r="46" fill="url(#cg)"/>
-          <circle cx="158" cy="372" r="36" stroke="#9a5f10" stroke-width="2.5" opacity=".7"/>
-          <text x="158" y="388" text-anchor="middle" font-family="Big Shoulders Display, Impact, sans-serif" font-weight="900" font-size="46" fill="#5a3508">RM</text>
+        <g class="stack">
+          <g class="pc pc1"><use href="#coin" x="180" y="400"/></g>
+          <g class="pc pc2"><use href="#coin" x="180" y="366"/></g>
+          <g class="pc pc3"><use href="#coin" x="180" y="332"/></g>
+          <g class="pc pc4">
+            <use href="#coin" x="180" y="298"/>
+            <text transform="translate(180 308) scale(1 .52)" text-anchor="middle" font-family="Big Shoulders Display, Impact, sans-serif" font-weight="900" font-size="78" fill="#5a3508">20%</text>
+          </g>
         </g>
-        <path class="hook-path" pathLength="1" d="M250 66V330A92 92 0 0 1 66 330V268" stroke="url(#hg)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
-        <path class="hook-tip" d="M56 276L66 226L76 276Z M76 258L96 270L76 286Z" fill="url(#hg)" stroke="url(#hg)" stroke-width="3" stroke-linejoin="round"/>
+        <g class="vcoin">
+          <circle cx="278" cy="150" r="52" fill="url(#vio)"/>
+          <circle cx="278" cy="150" r="41" stroke="#3b1280" stroke-width="2.5" opacity=".5"/>
+          <text x="278" y="168" text-anchor="middle" font-family="Big Shoulders Display, Impact, sans-serif" font-weight="900" font-size="54" fill="#2a0a5e">5%</text>
+        </g>
+        <g class="chip">
+          <rect x="22" y="438" width="270" height="48" rx="24" fill="#1c0b35" stroke="#b184ff" stroke-width="2"/>
+          <path d="M52 462a8 8 0 0 1 8-8h8M80 462a8 8 0 0 1-8 8h-8M60 462h12" stroke="#ffe3a1" stroke-width="3" stroke-linecap="round"/>
+          <text x="96" y="468" font-family="Hanken Grotesk, system-ui, sans-serif" font-weight="700" font-size="17" fill="#e3d3ff">?ref=REF-XXXXX</text>
+        </g>
+        <path class="spark s1" d="M60 120l8 18 18 8-18 8-8 18-8-18-18-8 18-8z" fill="#ffe3a1"/>
+        <path class="spark s2" d="M320 300l5 11 11 5-11 5-5 11-5-11-11-5 11-5z" fill="#b184ff"/>
       </svg>
     </div>
   </div>
